@@ -1,0 +1,30 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+
+
+# 1. Security (CRITICAL)
+.env
+.env.local
+
+# 2. Virtual Environment
+.venv/
+venv/
+__pycache__/
+
+# 3. Databases (Don't push these, let the user regenerate them)
+chroma_db/
+agent_storage.db
+tickets.db
+*.db
+*.sqlite3
+
+# 4. Logs and temporary files
+db_checker.txt
+load_data.txt
+uv.lock

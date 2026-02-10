@@ -1,0 +1,15 @@
+IT HELPDESK POLICY - 2025
+
+1. HARDWARE REQUESTS
+   - Standard Laptop: Dell XPS 13. Available to all employees.
+   - Performance Laptop: MacBook Pro M3. Only available to Engineering and Design teams. Requires Manager Approval.
+   - Monitors: One 27-inch monitor per employee.
+
+2. REPAIRS & DAMAGES
+   - Cracked Screen: This is a Tier 2 issue.
+   - Keyboard Malfunction: This is a Tier 1 issue.
+   - Water Damage: This is a Tier 3 issue and requires an Incident Report.
+
+3. SOFTWARE
+   - VS Code: Pre-installed on all machines.
+   - Docker: Requires a "DevOps" license key.

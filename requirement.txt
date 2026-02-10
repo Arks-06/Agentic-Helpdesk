@@ -1,0 +1,16 @@
+agno
+groq
+lancedb
+tantivy
+pypdf
+uvicorn
+phidata
+openai
+fastembed==0.3.4
+python-dotenv
+chromadb
+sentence-transformers
+numpy<2
+duckduckgo-search
+yfinance
+sqlalchemy
